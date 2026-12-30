@@ -1,0 +1,9 @@
+[project]
+name = "resolvit"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.5",
+]
