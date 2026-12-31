@@ -3,7 +3,21 @@ name = "resolvit"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "fastapi>=0.170.9",
     "langchain>=1.7.1",
     "langchain-groq>=1.2.1",
+    "pyjwt>=2.15.1",
     "python-dotenv>=1.2.5",
+    "python-multipart>=0.0.37",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.58.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.4",
+    "pytest>=9.2.0",
 ]
