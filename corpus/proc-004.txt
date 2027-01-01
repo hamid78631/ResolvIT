@@ -1,0 +1,15 @@
+Dépannage d’une imprimante
+Référence : PROC-004
+Catégorie : Dépannage / Impression
+Système : Windows 10 et 11
+Version : 1.0
+Statut : en vigueur
+Format : TXT
+Document de démonstration fictif
+
+Procédure
+1. Vérifier que l’imprimante choisie correspond au bureau ou à la salle.
+2. Consulter la file et annuler uniquement ses propres travaux bloqués.
+3. Lire l’écran de l’imprimante pour repérer un manque de papier signalé.
+4. Ne pas ouvrir les capots techniques ni retirer un élément de force.
+5. Noter le nom de l’imprimante et le code affiché pour le support.
