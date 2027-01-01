@@ -1,0 +1,15 @@
+Dépannage VPN
+Référence : PROC-002
+Catégorie : Dépannage / VPN
+Système : Windows 10 et 11
+Version : 1.3
+Statut : en vigueur
+Format : TXT
+Document de démonstration fictif
+
+Procédure
+1. Vérifier que l’accès Internet fonctionne avant de lancer le VPN.
+2. Ouvrir le client officiel et choisir le profil institutionnel.
+3. Valider la demande MFA dans l’application officielle.
+4. Après deux échecs, arrêter les tentatives et noter le code affiché.
+5. Ne jamais transmettre un mot de passe ni un code MFA au support.
