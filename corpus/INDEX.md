@@ -1,16 +1,14 @@
-# Corpus de démonstration ResolvIT
+# Corpus ResolvIT (documents fictifs)
 
-10 procédures fictives, réparties en 5 PDF et 5 TXT. Les catégories couvrent dépannage, installation, sécurité et services.
-
-| Fichier | Catégorie | Résumé |
-|---|---|---|
-| `proc-001.pdf` | Dépannage / Wi-Fi | Dépannage du Wi-Fi institutionnel et informations à transmettre au support. |
-| `proc-002.txt` | Dépannage / VPN | Contrôles du VPN, MFA et conduite à tenir après deux échecs. |
-| `proc-003.pdf` | Dépannage / Messagerie | Accès sécurisé à la messagerie et vérifications de navigateur. |
-| `proc-004.txt` | Dépannage / Impression | Vérification sûre de la file d’impression et signalement d’erreurs. |
-| `proc-005.pdf` | Installation / Poste de travail | Étapes de préparation et de configuration initiale d’un poste. |
-| `proc-006.txt` | Installation / Logiciels | Installation d’un logiciel depuis le catalogue approuvé. |
-| `proc-007.pdf` | Sécurité / Hameçonnage | Conduite à tenir face à un courriel ou lien suspect. |
-| `proc-008.txt` | Sécurité / Compte | Règles de protection du mot de passe et des demandes MFA. |
-| `proc-009.pdf` | Service / Sauvegarde | Bonnes pratiques pour sauvegarder et retrouver ses fichiers. |
-| `proc-010.txt` | Service / Incident | Informations à fournir lors d’une panne de service collective. |
+| N° | Référence | Document | Fichier | Format | Catégorie | Version |
+|---|---|---|---|---|---|---|
+| 1 | RIT-PROC-001 | Connexion au Wi-Fi sous Windows | [01-wifi-windows.docx](01-wifi-windows.docx) | DOCX | Réseau | 1.0 |
+| 2 | RIT-PROC-002 | Connexion au VPN sous Windows | [02-vpn-windows.pdf](02-vpn-windows.pdf) | PDF | Accès distant | 1.0 |
+| 3 | RIT-PROC-003 | Problèmes de messagerie | [03-messagerie.docx](03-messagerie.docx) | DOCX | Collaboration | 1.0 |
+| 4 | RIT-PROC-004 | Imprimante qui n'imprime pas | [04-imprimante.pdf](04-imprimante.pdf) | PDF | Périphériques | 1.0 |
+| 5 | RIT-PROC-005 | Mot de passe oublié ou compte verrouillé | [05-mot-de-passe-compte.docx](05-mot-de-passe-compte.docx) | DOCX | Identité et accès | 1.0 |
+| 6 | RIT-PROC-006 | Problème d'authentification multifacteur | [06-mfa.pdf](06-mfa.pdf) | PDF | Identité et sécurité | 1.0 |
+| 7 | RIT-PROC-007 | Accès à un dossier partagé | [07-dossier-partage.docx](07-dossier-partage.docx) | DOCX | Fichiers et droits | 1.0 |
+| 8 | RIT-PROC-008 | Problème d'accès à l'intranet | [08-intranet.pdf](08-intranet.pdf) | PDF | Applications web | 1.0 |
+| 9 | RIT-PROC-009 | Problème de téléphonie ou de visioconférence | [09-visio-telephonie.docx](09-visio-telephonie.docx) | DOCX | Collaboration et voix | 1.0 |
+| 10 | RIT-PROC-010 | Ordinateur lent ou qui ne démarre pas | [10-pc-lent-demarrage.pdf](10-pc-lent-demarrage.pdf) | PDF | Poste de travail | 1.0 |
