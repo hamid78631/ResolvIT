@@ -4,8 +4,10 @@ version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.170.9",
-    "langchain>=1.7.1",
+    "fastmcp>=4.2.12",
     "langchain-groq>=1.2.1",
+    "langchain>=1.7.1",
+    "mcp>=2.3",
     "pyjwt>=2.15.1",
     "python-dotenv>=1.2.5",
     "python-multipart>=0.0.37",
